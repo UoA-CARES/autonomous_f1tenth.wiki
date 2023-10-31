@@ -9,7 +9,7 @@
 
 [[CarGoal]]
 
-CarWall
+[[CarWall]]
 
 CarBlock
 
