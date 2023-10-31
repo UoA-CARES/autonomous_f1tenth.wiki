@@ -1,4 +1,4 @@
-# CarTrack
+# CarBeat
 
 ## Task
 Drive the F1tenth car through a track layout, while avoiding the track walls. Extra reward for overtaking opponent vehicles.
