@@ -11,10 +11,10 @@
 
 [[CarWall]]
 
-CarBlock
+[[CarBlock]]
 
-CarTrack
+[[CarTrack]]
 
-CarBeat
+[[CarBeat]]
 
 ## Reinforcement Learning
