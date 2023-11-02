@@ -6,4 +6,5 @@ This repository is designed to control an F1Tenth vehicle, either physically or 
 ## Quick links
 
 [[Usecases]]
+
 [[Program Structure]]
